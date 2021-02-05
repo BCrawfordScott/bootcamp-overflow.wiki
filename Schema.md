@@ -24,7 +24,7 @@
 | column | type | constraints | | 
 |---|---|---|---|
 | body | text | Not Null | |
-| question | Int | Not Null | foreignKey:Questions |
+| questionId | Int | Not Null | foreignKey:Questions |
 | instructorId | Int | Not Null | foreignKey:users:Instructor |
 | createdAt | datetime | Not Null | |
 | updatedAt | datetime | Not Null | |
